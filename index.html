@@ -1,0 +1,23 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slinky Rainbow Cursor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="scene">
+    <canvas id="stage" aria-label="Slinky Rainbow Cursor"></canvas>
+    <div class="shape-controls" aria-label="Shape controls">
+      <button class="shape-btn is-active" data-shape="circle" title="Circle" aria-label="Circle">○</button>
+      <button class="shape-btn" data-shape="triangle" title="Triangle" aria-label="Triangle">△</button>
+      <button class="shape-btn" data-shape="square" title="Square" aria-label="Square">□</button>
+      <button class="shape-btn" data-shape="star" title="Star" aria-label="Star">★</button>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

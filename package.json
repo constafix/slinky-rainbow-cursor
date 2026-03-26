@@ -1,0 +1,14 @@
+{
+  "name": "slinky-rainbow-cursor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Slinky Rainbow Cursor prepared for Cloudflare Pages",
+  "scripts": {
+    "dev": "wrangler pages dev .",
+    "deploy": "wrangler pages deploy .",
+    "deploy:prod": "wrangler pages deploy . --project-name slinky-rainbow-cursor --branch main"
+  },
+  "devDependencies": {
+    "wrangler": "^4.10.0"
+  }
+}
